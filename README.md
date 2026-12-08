@@ -89,6 +89,7 @@ notebooks/
 ├── 25_meshes.ipynb
 ├── 26_examples_cnn.ipynb
 ├── 27_gnn_examples.ipynb
+├── 28_deep_sets_transformers
 └── 
 
 
