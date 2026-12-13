@@ -90,6 +90,7 @@ notebooks/
 ├── 26_examples_cnn.ipynb
 ├── 27_gnn_examples.ipynb
 ├── 28_deep_sets_transformers
+├── 29_intrinsic_mesh_cnn.ipynb
 └── 
 
 
