@@ -91,6 +91,9 @@ notebooks/
 ├── 27_gnn_examples.ipynb
 ├── 28_deep_sets_transformers
 ├── 29_intrinsic_mesh_cnn.ipynb
+├── 30_discrete_hodge_theory.ipynb
+├── 31_topological_deep_learning.ipynb
+├──
 └── 
 
 
